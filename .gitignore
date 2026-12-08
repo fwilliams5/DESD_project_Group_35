@@ -1,0 +1,25 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache and testing
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.env
+*-env.sh
+credentials*.sh
+credentials*.ps1
+
+# macOS
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
