@@ -1,0 +1,8 @@
+# Sprint 3 – Review
+
+| Team | Contribution - JIRA | Evidence (LINK) | Review? | Jira complete? |
+|---|---|---|---|---|
+| Finlay Williams | Complete end-to-end execution of BPMN workflow; Local Python code; Database schema created | [Jira](https://desd26-27.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none) | Database needs further population to accommodate different cases; Further database testing required to identify potential failures when using forms; Local Python code well implemented; Full deployment of BPMN workflow for product listing | Y |
+| Ben Olley | Ensure consistency between I* diagrams and BPMN diagrams; Relevant social and professional considerations | [Jira](https://desd26-27.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none) | Consistency and traceability between I* diagrams and BPMN diagrams ensured; Social and professional research carried out with supporting reasoning introduced | Y |
+| Dylan Knight | Ensure consistency between I* diagrams and BPMN diagrams; Relevant legal and ethical considerations | [Jira](https://desd26-27.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none) | Consistency and traceability between I* diagrams and BPMN diagrams ensured; Legal and ethical considerations researched and completed | Y |
+| Ashley Bell | Complete end-to-end execution of operational processes; User interaction; Alternative and exception flows where needed; Implement local Python code; Auditable Jira sprint | [Jira](https://desd26-27.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none) | Deployment of operational processes; User interaction added to inventory management through user task forms; Local Python code implemented | Y |
