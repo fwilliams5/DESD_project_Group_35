@@ -313,9 +313,7 @@ async def upload_non_organic_product(
     return result
 
 
-# --------------------------------------------------
-# Worker registration
-# --------------------------------------------------
+#worker handling 
 
 WORKER_HANDLERS = {
     "send-product-listing": send_product_listing,
