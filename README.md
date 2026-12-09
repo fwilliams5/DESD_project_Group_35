@@ -11,5 +11,5 @@ Implementation of Use Case 1
 ## Project Resources
 
 - [Jira] https://distributed-enterprise-software-development.atlassian.net/jira/software/projects/KAN/boards/2?filter=&groupBy=none
-- [Signed Contribution Matrix](contributions/contribution_matrix_group_35)
+- [Signed Contribution Matrix](contributions/contribution_matrix_group_35.pdf)
 - [Documentation Slides](presentation/slides_documented.pdf)
