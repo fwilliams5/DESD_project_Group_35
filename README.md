@@ -7,4 +7,9 @@ Implementation of Use Case 1
 3  23010496  Ashley Bell  Developer 
 4  23010498  Ben Olley  Developer 
 
-Link to public Jira for our sprints and tasks completed - https://distributed-enterprise-software-development.atlassian.net/jira/software/projects/KAN/boards/2?filter=&groupBy=none
+
+## Project Resources
+
+- [Jira] https://distributed-enterprise-software-development.atlassian.net/jira/software/projects/KAN/boards/2?filter=&groupBy=none
+- [Signed Contribution Matrix](contributions/contribution_matrix_group_35)
+- [Documentation Slides](presentation/slides_documented.pdf)
