@@ -2,10 +2,12 @@
 
 Implementation of Use Case 1 
 
-1  24064304  Finlay Williams  Developer 
-2  23078940  Dylan Knight  Developer 
-3  23010496  Ashley Bell  Developer 
-4  23010498  Ben Olley  Developer 
+| No. | Student ID | Name | Role |
+|:---:|:----------:|------|------|
+| 1 | 24064304 | Finlay Williams | Developer |
+| 2 | 23078940 | Dylan Knight | Developer |
+| 3 | 23010496 | Ashley Bell | Developer |
+| 4 | 23010498 | Ben Olley | Developer |
 
 
 ## Project Resources
