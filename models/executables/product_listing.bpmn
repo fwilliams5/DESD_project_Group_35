@@ -16,7 +16,7 @@
     </bpmn:startEvent>
     <bpmn:sendTask id="Activity_0huxv1g" name="Send product listing marketplace">
       <bpmn:extensionElements>
-        <zeebe:taskDefinition type="send-product-listing" retries="3" />
+        <zeebe:taskDefinition type="g35-pl-send-product-listing" retries="3" />
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_100vlzm</bpmn:incoming>
       <bpmn:outgoing>Flow_0vsjkxb</bpmn:outgoing>
@@ -84,7 +84,7 @@
     </bpmn:exclusiveGateway>
     <bpmn:sendTask id="Activity_1stb6ka" name="Send validation failure">
       <bpmn:extensionElements>
-        <zeebe:taskDefinition type="send-validation-failure" retries="3" />
+        <zeebe:taskDefinition type="g35-pl-send-validation-failure" retries="3" />
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0t5xuf9</bpmn:incoming>
       <bpmn:outgoing>Flow_0tin605</bpmn:outgoing>
@@ -99,21 +99,21 @@
     </bpmn:endEvent>
     <bpmn:serviceTask id="Activity_0uxwlt1" name="Upload with no organic certification">
       <bpmn:extensionElements>
-        <zeebe:taskDefinition type="upload-non-organic-product" retries="3" />
+        <zeebe:taskDefinition type="g35-pl-upload-non-organic-product" retries="3" />
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0hx3vu7</bpmn:incoming>
       <bpmn:outgoing>Flow_01dh84g</bpmn:outgoing>
     </bpmn:serviceTask>
     <bpmn:serviceTask id="Activity_07w1za4" name="Upload with organic certification">
       <bpmn:extensionElements>
-        <zeebe:taskDefinition type="upload-organic-product" retries="3" />
+        <zeebe:taskDefinition type="g35-pl-upload-organic-product" retries="3" />
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1wsxdvy</bpmn:incoming>
       <bpmn:outgoing>Flow_11ucg5r</bpmn:outgoing>
     </bpmn:serviceTask>
     <bpmn:sendTask id="Activity_0bjwo0w" name="Request for organic certification">
       <bpmn:extensionElements>
-        <zeebe:taskDefinition type="request-organic-certification" retries="3" />
+        <zeebe:taskDefinition type="g35-pl-request-organic-certification" retries="3" />
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_025veai</bpmn:incoming>
       <bpmn:outgoing>Flow_0kjcp38</bpmn:outgoing>
@@ -153,7 +153,7 @@
     <bpmn:sequenceFlow id="Flow_1wsxdvy" sourceRef="Activity_168fok7" targetRef="Activity_07w1za4" />
     <bpmn:serviceTask id="Activity_0kjmyd2" name="Check for valid product information">
       <bpmn:extensionElements>
-        <zeebe:taskDefinition type="validate-product-information" retries="3" />
+        <zeebe:taskDefinition type="g35-pl-validate-product-information" retries="3" />
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1urv0r4</bpmn:incoming>
       <bpmn:outgoing>Flow_1ipf0xf</bpmn:outgoing>
@@ -202,14 +202,14 @@
     </bpmn:exclusiveGateway>
     <bpmn:sendTask id="Activity_1096toy" name="Send organic approval to marketplace">
       <bpmn:extensionElements>
-        <zeebe:taskDefinition type="send-organic-approval" retries="3" />
+        <zeebe:taskDefinition type="g35-pl-send-organic-approval" retries="3" />
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_02w0lfu</bpmn:incoming>
       <bpmn:outgoing>Flow_0mu00pl</bpmn:outgoing>
     </bpmn:sendTask>
     <bpmn:sendTask id="Activity_1q9z03o" name="Send non organic approval to marketplace">
       <bpmn:extensionElements>
-        <zeebe:taskDefinition type="send-non-organic-approval" retries="3" />
+        <zeebe:taskDefinition type="g35-pl-send-non-organic-approval" retries="3" />
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1v2m6cm</bpmn:incoming>
       <bpmn:outgoing>Flow_1jckins</bpmn:outgoing>
@@ -319,14 +319,14 @@
     <bpmn:sequenceFlow id="Flow_1g0dxci" sourceRef="Event_07r8p1k" targetRef="Gateway_0818bfn" />
     <bpmn:serviceTask id="Activity_1qh756g" name="Check for service availability">
       <bpmn:extensionElements>
-        <zeebe:taskDefinition type="check-service-availability" retries="3" />
+        <zeebe:taskDefinition type="g35-pl-check-service-availability" retries="3" />
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_10xwijr</bpmn:incoming>
       <bpmn:outgoing>Flow_1kpeu88</bpmn:outgoing>
     </bpmn:serviceTask>
     <bpmn:serviceTask id="Activity_1a13o9d" name="Check for organic certification">
       <bpmn:extensionElements>
-        <zeebe:taskDefinition type="check-organic-certification" retries="3" />
+        <zeebe:taskDefinition type="g35-pl-check-organic-certification" retries="3" />
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1ebnqi7</bpmn:incoming>
       <bpmn:outgoing>Flow_16zb6ae</bpmn:outgoing>
@@ -356,12 +356,12 @@
     </bpmn:exclusiveGateway>
     <bpmn:sequenceFlow id="Flow_13bs7ph" sourceRef="Gateway_16pc1cg" targetRef="Gateway_16b6isw" />
   </bpmn:process>
-  <bpmn:message id="Message_20qa7qq" name="product-listing-validation-failed" />
-  <bpmn:message id="Message_2v8mtbu" name="organic-certification-requested" />
+  <bpmn:message id="Message_20qa7qq" name="g35-pl-product-listing-validation-failed" />
+  <bpmn:message id="Message_2v8mtbu" name="g35-pl-organic-certification-requested" />
   <bpmn:message id="Message_1v4lpes" name="certification-result" />
-  <bpmn:message id="Message_1higl3g" name="product-listing-submitted" />
+  <bpmn:message id="Message_1higl3g" name="g35-pl-product-listing-submitted" />
   <bpmn:message id="Message_37me4bv" name="Message_37me4bv" />
-  <bpmn:message id="Message_09rgam6" name="certification-result">
+  <bpmn:message id="Message_09rgam6" name="g35-pl-certification-result">
     <bpmn:extensionElements>
       <zeebe:subscription correlationKey="=listingID" />
     </bpmn:extensionElements>
