@@ -135,27 +135,29 @@ def seed_certifications(db):
 
     print("Sample certifications created successfully.")
 
+#USE OF AI HERE TO HELP GUIDE ON GENERATING DB - UNDERSTOOD CODE - COMMENTS HERE
 
 def setup_database():
     """initialise the marketplace database."""
 
-    db = get_database()
+    db = get_database() # retrieve the connection to the mongoDB marketplace database
 
     create_collections(db)
-    create_indexes(db)
-    seed_producers(db)
+    create_indexes(db) #create indexes to improve query performance and prevent duplicate IDs
+    seed_producers(db)  #populate the database with sample producer accounts for testing
     seed_certifications(db)
 
-    print("\nDatabase setup complete.")
+    print("\nDatabase setup complete.") #ensure evidence of db setup
     print(f"Database: {db.name}")
-    print(f"Producers: {db.producers.count_documents({})}")
+    print(f"Producers: {db.producers.count_documents({})}") #producer count setup
     print(f"Products: {db.products.count_documents({})}")
     print(f"Certifications: {db.certifications.count_documents({})}")
-    print(f"Audit logs: {db.audit_logs.count_documents({})}")
+    print(f"Audit logs: {db.audit_logs.count_documents({})}") #audit log count
 
 
 if __name__ == "__main__":
     try:
         setup_database()
-    finally:
+    finally: #always close the mongoDB connection - even if an error occurs
+        # during database setup - to release connection resource
         close_connection()

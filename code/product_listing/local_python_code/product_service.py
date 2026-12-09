@@ -75,16 +75,21 @@ def publish_product(data, is_organic):
     # persist the product
     saved_product = save_product(product)
 
-    # record the publication in the audit log
+    # record the publication in the audit log - USE OF AI HERE TO GUIDE ON CREATING AUDIT LOG - UNDERSTOOD CODE AFTER - THROUGH EVIDENCE COMMENTS
     create_audit_log(
-        listing_id=listing_id,
-        producer_id=saved_product["producerID"],
-        action="PRODUCT_PUBLISHED",
-        details={
-            "productName": saved_product["productName"],
-            "isOrganic": saved_product["isOrganic"],
+        listing_id=listing_id,     #create an audit log after the product has been successfully saved - improve transparency and traceability with mongoDB
+    #this provides a historical record of product publication activity
+        producer_id=saved_product["producerID"],   #use the unique listing id to link audit record
+        # to correspondingg product in the database
+        action="PRODUCT_PUBLISHED",       #retrieve the producer id from the saved product
+        # to identify which producer is responsible for the listing
+        details={ #store  any additional information about published product
+        # using dictionarey of relevant product attributes
+            "productName": saved_product["productName"], #if non organic or organic
+            "isOrganic": saved_product["isOrganic"], #if published
             "certificationStatus": saved_product[
-                "certificationStatus"
+                "certificationStatus" #record final certification status of product
+            # this provides evidence of the certification outcome
             ]
         }
     )
