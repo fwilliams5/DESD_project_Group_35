@@ -1,0 +1,119 @@
+{
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.9.0",
+  "exporter": {
+    "name": "Camunda Web Modeler",
+    "version": "local"
+  },
+  "schemaVersion": 18,
+  "id": "stock-is-inspected-00n3nrl",
+  "components": [
+    {
+      "type": "text",
+      "layout": {
+        "row": "Row_0001",
+        "columns": null
+      },
+      "id": "Field_0001",
+      "text": "# Warehouse shipment inspection"
+    },
+    {
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0002",
+        "columns": null
+      },
+      "id": "Field_0002",
+      "label": "Shipment ID",
+      "key": "shipmentID",
+      "readonly": true
+    },
+    {
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_0003",
+        "columns": null
+      },
+      "id": "Field_0003",
+      "label": "Weight checked",
+      "key": "weightChecked",
+      "defaultValue": false
+    },
+    {
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_0004",
+        "columns": null
+      },
+      "id": "Field_0004",
+      "label": "Products checked",
+      "key": "productsChecked",
+      "defaultValue": false
+    },
+    {
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_0005",
+        "columns": null
+      },
+      "id": "Field_0005",
+      "label": "Origin checked",
+      "key": "originChecked",
+      "defaultValue": false
+    },
+    {
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_0006",
+        "columns": null
+      },
+      "id": "Field_0006",
+      "label": "Destination checked",
+      "key": "destinationChecked",
+      "defaultValue": false
+    },
+    {
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_0007",
+        "columns": null
+      },
+      "id": "Field_0007",
+      "label": "Organic certificate checked",
+      "key": "organicCertificateChecked",
+      "defaultValue": false
+    },
+    {
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_0008",
+        "columns": null
+      },
+      "id": "Field_0008",
+      "label": "Stock matches the shipment order",
+      "key": "stockMatchesOrder",
+      "defaultValue": false
+    },
+    {
+      "type": "textarea",
+      "layout": {
+        "row": "Row_0009",
+        "columns": null
+      },
+      "id": "Field_0009",
+      "label": "Additional notes",
+      "key": "additionalNotes"
+    },
+    {
+      "type": "button",
+      "layout": {
+        "row": "Row_0010",
+        "columns": null
+      },
+      "id": "Field_0010",
+      "label": "Record inspection",
+      "action": "submit"
+    }
+  ],
+  "type": "default"
+}

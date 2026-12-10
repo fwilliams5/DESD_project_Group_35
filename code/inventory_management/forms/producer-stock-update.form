@@ -1,0 +1,126 @@
+{
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.9.0",
+  "exporter": {
+    "name": "Camunda Web Modeler",
+    "version": "local"
+  },
+  "schemaVersion": 18,
+  "id": "Form_0n9u02y",
+  "components": [
+    {
+      "type": "text",
+      "layout": {
+        "row": "Row_0001",
+        "columns": null
+      },
+      "id": "Field_0001",
+      "text": "# Stock update\nSubmit a shipment of produce to the Marketplace."
+    },
+    {
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0002",
+        "columns": null
+      },
+      "id": "Field_0002",
+      "label": "Producer ID",
+      "key": "producerId",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0003",
+        "columns": null
+      },
+      "id": "Field_0003",
+      "label": "Product SKU",
+      "key": "productSku",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "type": "number",
+      "layout": {
+        "row": "Row_0004",
+        "columns": null
+      },
+      "id": "Field_0004",
+      "label": "Quantity available",
+      "key": "quantityAvailable",
+      "validate": {
+        "required": true,
+        "min": 1
+      }
+    },
+    {
+      "type": "select",
+      "layout": {
+        "row": "Row_0005",
+        "columns": null
+      },
+      "id": "Field_0005",
+      "label": "Unit",
+      "key": "unit",
+      "validate": {
+        "required": true
+      },
+      "values": [
+        {
+          "label": "Kilograms (kg)",
+          "value": "kg"
+        },
+        {
+          "label": "Litres (l)",
+          "value": "l"
+        },
+        {
+          "label": "Units",
+          "value": "unit"
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_0006",
+        "columns": null
+      },
+      "id": "Field_0006",
+      "label": "Organic certified",
+      "key": "organicCertified",
+      "defaultValue": false
+    },
+    {
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0007",
+        "columns": null
+      },
+      "id": "Field_0007",
+      "label": "Certificate number",
+      "key": "certificateNumber",
+      "validate": {
+        "required": true
+      },
+      "conditional": {
+        "hide": "=organicCertified != true"
+      }
+    },
+    {
+      "type": "button",
+      "layout": {
+        "row": "Row_0008",
+        "columns": null
+      },
+      "id": "Field_0008",
+      "label": "Submit stock update",
+      "action": "submit"
+    }
+  ],
+  "type": "default"
+}
